@@ -17,11 +17,11 @@
       <!-- Left: Name/Logo -->
       <div class="flex-shrink-0">
 		<div class="flex items-center">
-			<div class="bg-white rounded-4xl w-11 h-11 mr-1 flex items-center justify-center">
-				<a href="/">gm</a>
+			<div class="bg-indigo-8 rounded-4xl w-11 h-11 mr-1 flex items-center justify-center">
+				<a href="/" class="font-talisman text-grey-1">GM</a>
 			</div>
-			<div class="bg-white rounded-4xl w-5 h-5 mr-1"></div>
-			<div class="bg-white rounded-4xl w-3 h-3"></div>
+			<div class="bg-indigo-8 rounded-4xl w-5 h-5 mr-1"></div>
+			<div class="bg-indigo-8 rounded-4xl w-3 h-3"></div>
 		</div>
         
       </div>

@@ -13,11 +13,11 @@
     <!-- Content -->
     <div class="flex-row">
         <div class="text-black">
-        <h1 class="text-5xl font-bold mb-4">Interactive Creativity</h1>
-        <p class="text-xl">by Gabriel Mermer</p>
+        <h1 class="text-5xl mb-4 font-talisman">Interactive Creativity</h1>
+        <p class="text-5xl font-talisman">by Gabriel Mermer</p>
         </div>
         <div>
-            <p>Hey, I'm Gabriel.</p>
+            <p class="">Hey, I'm Gabriel.</p>
             <p>Designer, developer, user experience enthusiast.</p>
             <p>Digital is my playground.</p>
         </div>

@@ -1,3 +1,43 @@
 @import 'tailwindcss';
 @plugin '@tailwindcss/forms';
 @plugin '@tailwindcss/typography';
+
+
+
+@font-face {
+    font-family: Talisman-Compact-Regular;
+    font-style: normal;
+    font-weight: 200 700;
+    font-display: swap;
+    src: url("$lib/font/PPTalisman-Compact-Regular.otf") format("opentype");
+}
+
+
+@theme {
+    --font-talisman: Talisman-Compact-Regular;
+    /* main shades */
+    --color-indigo-1: #19216C;
+    --color-indigo-2: #2D3A8C;
+    --color-indigo-3: #35469C;
+    --color-indigo-4: #4055A8;
+    --color-indigo-5: #4C63B6;
+    --color-indigo-6: #647ACB;
+    --color-indigo-7: #7B93DB;
+    --color-indigo-8: #98AEEB;
+    --color-indigo-9: #BED0F7;
+    --color-indigo-10: #E0E8F9;
+    
+    /* grey shades*/
+    --color-grey-1: #1F2933;
+    --color-grey-2: #323F4B;
+    --color-grey-3: #3E4C59;
+    --color-grey-4: #52606D;
+    --color-grey-5: #616E7C;
+    --color-grey-6: #7B8794;
+    --color-grey-7: #9AA5B1;
+    --color-grey-8: #CBD2D9;
+    --color-grey-9: #E4E7EB;
+    --color-grey-10: #F5F7FA;
+
+
+}
