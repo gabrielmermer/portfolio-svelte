@@ -1,2 +1,27 @@
-<h1>Welcome to SvelteKit</h1>
-<p>Visit <a href="https://svelte.dev/docs/kit">svelte.dev/docs/kit</a> to read the documentation</p>
+<script>
+	import hero_desktop from '$lib/img/hero-desktop.webp';
+</script>
+
+<section class="relative flex items-center justify-left h-[80vh]">
+  <!-- Background image -->
+    <enhanced:img 
+    src="{hero_desktop}" 
+    alt="Hero background"
+    class="absolute inset-0 w-full h-full object-cover -z-10"
+    />
+
+    <!-- Content -->
+    <div class="flex-row">
+        <div class="text-black">
+        <h1 class="text-5xl font-bold mb-4">Interactive Creativity</h1>
+        <p class="text-xl">by Gabriel Mermer</p>
+        </div>
+        <div>
+        <p>Hey, I'm Gabriel.</p>
+        <p>Designer, developer, user experience enthusiast.</p>
+        <p>Digital is my playground.</p>
+        </div>
+    </div>
+    
+</section>
+
