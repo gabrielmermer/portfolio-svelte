@@ -17,11 +17,30 @@
         <p class="text-xl">by Gabriel Mermer</p>
         </div>
         <div>
-        <p>Hey, I'm Gabriel.</p>
-        <p>Designer, developer, user experience enthusiast.</p>
-        <p>Digital is my playground.</p>
+            <p>Hey, I'm Gabriel.</p>
+            <p>Designer, developer, user experience enthusiast.</p>
+            <p>Digital is my playground.</p>
         </div>
     </div>
     
 </section>
+
+<h1>A</h1>
+<h1>A</h1>
+<h1>A</h1>
+<h1>A</h1>
+<h1>A</h1>
+<h1>A</h1>
+<h1>A</h1>
+<h1>A</h1>
+<h1>A</h1>
+<h1>A</h1>
+<h1>A</h1>
+<h1>A</h1>
+<h1>A</h1>
+<h1>A</h1>
+<h1>A</h1>
+<h1>A</h1>
+<h1>A</h1>
+<h1>A</h1>
 
